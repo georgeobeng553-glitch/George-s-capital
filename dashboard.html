@@ -47,8 +47,34 @@ footer{text-align:center;background:#071a35;color:white;padding:24px;margin-top:
 <a href="#loan" class="button">Explore</a>
 </div>
 
+
 <div class="card">
-<h3>📋 Application Status</h3>
+  <h3>📋 Application Status</h3>
+  <p>Check your demonstration application status.</p>
+
+  <select id="demoStatus" style="width:100%;padding:12px;margin:15px 0">
+    <option value="Pending">Pending</option>
+    <option value="Under Review">Under Review</option>
+    <option value="Approved (Demo)">Approved (Demo)</option>
+    <option value="Declined (Demo)">Declined (Demo)</option>
+  </select>
+
+  <button class="button" onclick="updateStatus()">
+    Update Status
+  </button>
+
+  <h3 id="statusResult" style="margin-top:20px">
+    Status: Pending
+  </h3>
+</div>
+
+<script>
+function updateStatus() {
+  const status = document.getElementById("demoStatus").value;
+  document.getElementById("statusResult").textContent = "Status: " + status;
+}
+</script>
+
 <p>No demonstration application has been submitted.</p>
 </div>
 
