@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | George's Capital</title>
+<style>
+*{box-sizing:border-box;font-family:Arial;margin:0;padding:0}
+body{background:#f2f5fa;min-height:100vh;display:grid;place-items:center;padding:20px}
+.container{background:white;width:100%;max-width:420px;padding:32px;border-radius:15px;box-shadow:0 5px 25px #0001}
+h2{text-align:center;color:#071a35;margin-bottom:10px}
+.brand{text-align:center;color:#c69a35;font-weight:bold;font-size:22px;margin-bottom:25px}
+p{text-align:center;color:#777;margin-bottom:22px}
+label{display:block;margin:15px 0 7px;font-weight:bold;color:#17243a}
+input{width:100%;padding:13px;border:1px solid #ddd;border-radius:7px}
+button{width:100%;padding:14px;background:#e9bd58;color:#071a35;border:0;border-radius:7px;font-weight:bold;margin-top:20px;cursor:pointer}
+a{color:#164777;text-decoration:none}
+.back{text-align:center;margin-top:20px}
+#message{margin-top:18px;text-align:center;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="brand">GEORGE'S CAPITAL</div>
+<h2>Welcome Back</h2>
+<p>Demo login interface</p>
+
+<form id="loginForm">
+<label>Demo Email</label>
+<input type="email" placeholder="example@email.com" required>
+
+<label>Demo Password</label>
+<input type="password" placeholder="Enter sample password" required>
+
+<button type="submit">Login Demo</button>
+</form>
+
+<div id="message"></div>
+
+<div class="back">
+<p><a href="index.html">Return to Homepage</a></p>
+</div>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent =
+"Demo only. No account was logged in and no password was saved.";
+});
+</script>
+</body>
+</html>
