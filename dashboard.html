@@ -57,9 +57,63 @@ footer{text-align:center;background:#071a35;color:white;padding:24px;margin-top:
 <p>Learn budgeting, saving and responsible borrowing.</p>
 <a href="index.html#services" class="button">Learn More</a>
 </div>
+</d
+
+<h2 id="loan">Loan Application</h2>
+
+<div class="card">
+  <h3>Apply for a Demo Loan</h3>
+  <p>Enter sample details to test how the application works.</p>
+
+  <form id="loanForm">
+    <label>Demo Loan Amount (GH₵)</label>
+    <input type="number" id="amount" min="100" max="1000"
+      placeholder="Enter amount (100 - 1000)" required
+      style="width:100%;padding:13px;margin:12px 0;border:1px solid #ccc;border-radius:6px">
+
+    <label>Repayment Period</label>
+    <select id="period" required
+      style="width:100%;padding:13px;margin:12px 0;border:1px solid #ccc;border-radius:6px">
+      <option value="1">1 month</option>
+      <option value="2">2 months</option>
+      <option value="3">3 months</option>
+      <option value="6">6 months</option>
+    </select>
+
+    <button type="submit" class="button">
+      Calculate Demo Repayment
+    </button>
+  </form>
+
+  <div id="result" style="margin-top:20px;line-height:1.8"></div>
 </div>
 
-<h2 id="loan">Loan Application Demo</h2>
+<script>
+document.getElementById("loanForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const amount = Number(document.getElementById("amount").value);
+  const period = Number(document.getElementById("period").value);
+
+  if (amount < 100 || amount > 1000) {
+    document.getElementById("result").textContent =
+      "Please enter an amount between GH₵100 and GH₵1,000.";
+    return;
+  }
+
+  const fee = amount * 0.05;
+  const total = amount + fee;
+  const monthly = total / period;
+
+  document.getElementById("result").innerHTML =
+    "<h3>Demo Calculation</h3>" +
+    "Sample amount: GH₵" + amount.toFixed(2) + "<br>" +
+    "Illustrative fee (5%): GH₵" + fee.toFixed(2) + "<br>" +
+    "Illustrative total: GH₵" + total.toFixed(2) + "<br>" +
+    "Monthly example: GH₵" + monthly.toFixed(2) +
+    "<p><strong>This is a practice calculation, not a real loan offer.</strong></p>";
+});
+</script>
 
 <div class="card">
 <h3>Practice Loan Application</h3>
