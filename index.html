@@ -1,289 +1,114 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>George's Capital | Build. Earn. Grow.</title>
-
+<title>George's Capital - Quick Loans in 30 Minutes</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background: #f4f6fa;
-  color: #17243a;
-}
-
-header {
-  background: #071a35;
-  color: white;
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #e9bd58;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 15px;
-  font-size: 14px;
-}
-
-.hero {
-  background: linear-gradient(135deg, #071a35, #123c70);
-  color: white;
-  padding: 85px 7%;
-  text-align: center;
-}
-
-.hero h1 {
-  font-size: 38px;
-  margin-bottom: 18px;
-}
-
-.hero h1 span {
-  color: #e9bd58;
-}
-
-.hero p {
-  line-height: 1.7;
-  max-width: 600px;
-  margin: 0 auto 25px;
-  color: #e0e8f5;
-}
-
-.btn {
-  display: inline-block;
-  background: #e9bd58;
-  color: #071a35;
-  padding: 14px 27px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-section {
-  padding: 65px 7%;
-  text-align: center;
-}
-
-.section-title {
-  font-size: 29px;
-  margin-bottom: 15px;
-}
-
-.subtitle {
-  color: #667085;
-  margin-bottom: 35px;
-  line-height: 1.6;
-}
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  padding: 30px 22px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,.06);
-}
-
-.card .symbol {
-  font-size: 35px;
-  margin-bottom: 15px;
-}
-
-.card h3 {
-  margin-bottom: 12px;
-  color: #123c70;
-}
-
-.card p {
-  color: #667085;
-  line-height: 1.6;
-}
-
-.about {
-  background: white;
-  line-height: 1.8;
-}
-
-.contact {
-<a href="login.html">Login</a>
-<a href="signup.html">Sign Up</a>
-  background: #eaf0f8;
-}
-
-footer {
-  background: #071a35;
-  color: white;
-  padding: 30px 7%;
-  text-align: center;
-  line-height: 1.8;
-}
-
-footer span {
-  color: #e9bd58;
-}
-
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-  }
-
-  nav a {
-    margin: 0 6px;
-    font-size: 13px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6fb;color:#111}
+header{background:#0b2a4a;color:white;padding:20px;text-align:center}
+header h1{font-size:28px} header h1 span{color:#ffcc00}
+header p{opacity:.9;margin-top:5px}
+.hero{background:linear-gradient(135deg,#0b2a4a,#124a7a);color:white;padding:30px 20px;text-align:center}
+.hero h2{font-size:26px;line-height:1.3}
+.hero p{margin:12px 0 18px;opacity:.9}
+.btn{display:inline-block;background:#ffcc00;color:#000;padding:13px 22px;border-radius:30px;font-weight:bold;text-decoration:none}
+.card{background:white;margin:18px;border-radius:16px;padding:20px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card h3{margin-bottom:12px;color:#0b2a4a}
+label{font-size:13px;font-weight:bold;display:block;margin-top:12px}
+input,select{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:10px;font-size:16px}
+.range{width:100%;margin-top:10px}
+.result{background:#eef6ff;border:1px dashed #0b2a4a;padding:15px;border-radius:12px;margin-top:15px;text-align:center}
+.result b{font-size:22px;color:#0b2a4a}
+.small{font-size:12px;color:#666;margin-top:6px;text-align:center}
+.steps{display:flex;gap:10px;text-align:center}
+.steps div{flex:1;background:#fff3cd;padding:12px;border-radius:12px;font-size:13px}
+.steps b{font-size:20px;display:block}
+footer{background:#0b2a4a;color:white;text-align:center;padding:20px;font-size:13px}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,.3)}
 </style>
 </head>
-
 <body>
 
-<header>
-  <div class="logo">GEORGE'S CAPITAL</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#services">Services</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
-  <a href="dashboard.html">Dashboard</a>
-</nav>
-</header>
+<header><h1>GEORGE'S <span>CAPITAL</span></h1><p>Build. Earn. Grow.</p></header>
 
-<div class="hero" id="home">
-  <h1>Welcome to <span>George's Capital</span></h1>
-  <p>
-    Your journey towards financial knowledge and growth
-    starts here. Discover smarter ways to understand,
-    plan and manage your finances.
-  </p>
-  <a href="#services" class="btn">Explore Our Services</a>
+<div class="hero">
+<h2>Need Cash Fast?<br>Get a Loan in 30 Minutes</h2>
+<p>Borrow up to GH₵ 5,000. Pay back in 30 days. Only 6.9% interest.</p>
+<a class="btn" href="#apply">Apply Now →</a>
 </div>
 
-<section id="services">
-  <h2 class="section-title">Our Services</h2>
-  <p class="subtitle">Explore what George's Capital offers.</p>
+<div class="card">
+<h3>🧮 Loan Calculator</h3>
+<label>How much do you want to borrow? GH₵ <span id="amtLabel">1000</span></label>
+<input class="range" type="range" id="amount" min="100" max="5000" step="50" value="1000" oninput="calc()">
+<div class="result">
+Pay back in 30 days<br><b id="total">GH₵ 1,069.00</b><br>
+<span style="font-size:13px">Interest: GH₵ <span id="interest">69.00</span> • 6.9% only</span>
+</div>
+<p class="small">Example: Borrow GH₵ 100 → Pay GH₵ 106.90</p>
+</div>
 
-  <div class="services">
-    <div class="card">
-      <div class="symbol">💰</div>
-      <h3>Financial Education</h3>
-      <p>Learn the basics of saving, budgeting and managing money.</p>
-    </div>
+<div class="card">
+<div class="steps">
+<div><b>1</b>Apply in 2 mins</div>
+<div><b>2</b>We approve</div>
+<div><b>3</b>You get cash</div>
+</div>
+</div>
 
-    <div class="card">
-      <div class="symbol">📊</div>
-      <h3>Financial Planning</h3>
-      <p>Understand how to set financial goals and plan ahead.</p>
-    </div>
+<div class="card" id="apply">
+<h3>📝 Apply For Loan</h3>
+<label>Full Name</label>
+<input type="text" id="name" placeholder="e.g. Kwame Mensah">
+<label>Phone / WhatsApp Number</label>
+<input type="tel" id="phone" placeholder="e.g. 059 840 3067">
+<label>Loan Amount (GH₵)</label>
+<input type="number" id="loanAmt" value="1000">
+<label>What is the loan for?</label>
+<select id="purpose"><option>Business</option><option>School Fees</option><option>Emergency</option><option>Personal</option><option>Other</option></select>
+<label>How will you pay back?</label>
+<select id="pay"><option>MoMo</option><option>Bank Transfer</option><option>Cash</option></select>
+<button onclick="sendWhatsApp()" style="width:100%;background:#25D366;color:white;border:none;padding:15px;border-radius:12px;font-size:17px;font-weight:bold;margin-top:18px">Send Application on WhatsApp →</button>
+<p class="small">Your application will open in WhatsApp to George's Capital. We reply within 30 minutes.</p>
+</div>
 
-    <div class="card">
-      <div class="symbol">🤝</div>
-      <h3>Loan Information</h3>
-      <p>Learn about borrowing, interest and responsible lending.</p>
-    </div>
-
-    <div class="card">
-      <div class="symbol">📈</div>
-      <h3>Growth Guidance</h3>
-      <p>Explore ways to build better financial habits.</p>
-    </div>
-  </div>
-</section>
-
-<section class="about" id="about">
-  <h2 class="section-title">About George's Capital</h2>
-  <p>
-    George's Capital is a digital finance project focused
-    on financial education, planning and helping people
-    understand money management.
-  </p>
-  <p><strong>Build. Earn. Grow.</strong></p>
-</section>
-
-<section class="contact" id="contact">
-  <h2 class="section-title">Contact Us</h2>
-  <p class="subtitle">
-    Have questions? We look forward to hearing from you.
-  </p>
-  <p>George's Capital | Ghana</p>
-</section>
+<div class="card">
+<h3>✅ Why Choose Us?</h3>
+<p>✔ No long paperwork<br>✔ Fast approval - 30 mins<br>✔ Only 6.9% for 30 days<br>✔ Safe & Confidential</p>
+</div>
 
 <footer>
-  <h3><span>GEORGE'S CAPITAL</span></h3>
-  <p>Build. Earn. Grow.</p>
-  <p>© 2026 George's Capital. All rights reserved.</p>
-  <p>Educational demonstration website. Not a lending service.</p>
+<b>George's Capital</b><br>
+WhatsApp: 059 840 3067<br>
+Accra, Ghana<br>© 2026 George's Capital
 </footer>
 
-<section id="auth-section" style="max-width:420px;margin:30px auto;padding:25px;background:#101827;color:white;border-radius:15px;font-family:Arial;">
-  <h2 style="text-align:center;color:#d4af37;">George's Capital</h2>
-  <h3 style="text-align:center;">Welcome Back</h3>
-
-  <div id="login-form">
-    <input id="login-email" type="email" placeholder="Email address" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
-    <input id="login-password" type="password" placeholder="Password" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
-    <button onclick="loginGC()" style="width:100%;padding:13px;background:#d4af37;border:0;">Login</button>
-    <p>New here? <a href="#" onclick="showSignup()" style="color:#d4af37;">Create an account</a></p>
-  </div>
-
-  <div id="signup-form" style="display:none;">
-    <input id="signup-name" placeholder="Full name" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
-    <input id="signup-email" type="email" placeholder="Email address" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
-    <input id="signup-password" type="password" placeholder="Create password" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
-    <button onclick="signupGC()" style="width:100%;padding:13px;background:#d4af37;border:0;">Sign Up</button>
-    <p>Already registered? <a href="#" onclick="showLogin()" style="color:#d4af37;">Login</a></p>
-  </div>
-  <p id="auth-message"></p>
-</section>
+<a class="wa" href="https://wa.me/233598403067?text=Hello%20George's%20Capital%2C%20I%20want%20a%20loan">💬</a>
 
 <script>
-function showSignup(){
- document.getElementById('login-form').style.display='none';
- document.getElementById('signup-form').style.display='block';
+function calc(){
+  let a = document.getElementById('amount').value;
+  document.getElementById('amtLabel').innerText = a;
+  let total = a * 1.069;
+  document.getElementById('total').innerText = 'GH₵ ' + total.toLocaleString('en-US',{minimumFractionDigits:2});
+  document.getElementById('interest').innerText = (total-a).toFixed(2);
+  document.getElementById('loanAmt').value = a;
 }
-function showLogin(){
- document.getElementById('signup-form').style.display='none';
- document.getElementById('login-form').style.display='block';
+function sendWhatsApp(){
+  let name = document.getElementById('name').value;
+  let phone = document.getElementById('phone').value;
+  let amt = document.getElementById('loanAmt').value;
+  let purpose = document.getElementById('purpose').value;
+  let pay = document.getElementById('pay').value;
+  if(!name || !phone){ alert('Please enter your name and phone number'); return; }
+  let total = (amt * 1.069).toFixed(2);
+  let msg = "Hello George's Capital, I want a loan.%0A%0AName: " + name + "%0APhone: " + phone + "%0AAmount: GH₵ " + amt + "%0APay back in 30 days: GH₵ " + total + "%0APurpose: " + purpose + "%0APayment: " + pay;
+  window.open('https://wa.me/233598403067?text=' + msg, '_blank');
 }
-function signupGC(){
- document.getElementById('auth-message').textContent=
- 'Account registration needs a secure authentication service to be connected.';
-}
-function loginGC(){
- document.getElementById('auth-message').textContent=
- 'Please connect the secure login service before signing in.';
-}
+calc();
 </script>
-
 </body>
 </html>
