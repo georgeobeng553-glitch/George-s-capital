@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>George's Capital - Loans Like Fido</title>
+<title>George's Capital - Quick Loans</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f0f2f7;color:#111;padding-bottom:80px}
@@ -23,22 +23,19 @@ input,select{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border
 .btn-green{background:#25D366;color:#fff}
 .btn-blue{background:#0b2a4a;color:#fff}
 .result{background:#eef6ff;border:1px dashed #0b2a4a;padding:13px;border-radius:12px;margin-top:12px;text-align:center}
-.badge{display:inline-block;background:#e6ffe9;color:#0a7a2a;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
 .loanRow{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #eee;font-size:14px}
 footer{text-align:center;font-size:12px;color:#888;margin-top:10px}
 .wa{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none}
 </style>
 </head>
 <body>
-<header><h1>GEORGE'S <span>CAPITAL</span></h1><p style="font-size:12px;opacity:.8">Loans Fast Like Fido • Build Your Score</p></header>
+<header><h1>GEORGE'S <span>CAPITAL</span></h1><p style="font-size:12px;opacity:.8">Fast Loans • Build Your Score</p></header>
 <div class="nav">
 <button onclick="showPage('home',this)" class="active">🏠 Home</button>
 <button onclick="showPage('apply',this)">💰 Borrow</button>
 <button onclick="showPage('myloans',this)">📋 My Loans</button>
 <button onclick="showPage('account',this)">👤 Account</button>
 </div>
-
-<!-- HOME -->
 <div id="home" class="page active">
 <div class="scoreBox">
 <p>Your Credit Score</p><div class="score" id="scoreDisplay">300</div>
@@ -52,68 +49,12 @@ footer{text-align:center;font-size:12px;color:#888;margin-top:10px}
 <div class="result">Pay back in 30 days: <b id="total">GH₵ 534.50</b><br><span style="font-size:13px">Interest 6.9%: GH₵ <span id="interest">34.50</span></span></div>
 <button class="btn" onclick="showPage('apply',document.querySelectorAll('.nav button')[1])">Apply Now →</button>
 </div>
-<div class="card"><h3>⭐ How to Grow Like Fido</h3><p style="font-size:14px;line-height:1.6">1. Borrow small first (GH₵ 200)<br>2. Pay back on time in 30 days<br>3. Your Score goes 300 → 450 → 600 → 750<br>4. Your Limit goes 200 → 500 → 1000 → 5000<br><br><b>Pay on time = Bigger loans!</b></p></div>
+<div class="card"><h3>⭐ How to Grow</h3><p style="font-size:14px;line-height:1.6">1. Borrow small first (GH₵ 200)<br>2. Pay back on time in 30 days<br>3. Your Score goes 300 → 450 → 600 → 750<br>4. Your Limit goes 200 → 500 → 1000 → 5000<br><br><b>Pay on time = Bigger loans!</b></p></div>
 </div>
-
-<!-- APPLY -->
 <div id="apply" class="page">
 <div class="card"><h3>💰 Apply For Loan</h3>
 <label>Full Name</label><input id="name" placeholder="e.g. Kwame Mensah">
 <label>Phone / WhatsApp</label><input id="phone" placeholder="0598403067">
 <label>Ghana Card Number</label><input id="ghanaCard" placeholder="GHA-123456789-0">
 <label>Loan Amount (GH₵)</label><input type="number" id="loanAmt" value="200">
-<label>Purpose</label><select id="purpose"><option>Business</option><option>School Fees</option><option>Emergency</option><option>Personal</option></select>
-<div class="result">You will pay back: <b id="applyTotal">GH₵ 213.80</b> in 30 days</div>
-<button class="btn btn-green" onclick="sendWhatsApp()">Send Application on WhatsApp →</button>
-<button class="btn btn-blue" onclick="saveLoan()">Save Loan In My Account (Demo)</button>
-<p style="font-size:12px;color:#666;margin-top:8px;text-align:center">We reply on WhatsApp within 30 mins. Approval is fast if your Ghana Card is valid.</p>
-</div>
-</div>
-
-<!-- MY LOANS -->
-<div id="myloans" class="page">
-<div class="card"><h3>📋 My Loans</h3><div id="loanList"><p style="color:#666;font-size:14px">No loans yet. Apply for your first loan to start building your score!</p></div></div>
-<div class="card"><h3>💳 Pay Back</h3><p style="font-size:14px">Send your payback to:<br><b>MoMo: 0598403067 - George Obeng</b><br>Reference: Your Name + Loan</p>
-<button class="btn btn-green" onclick="payBack()">I Have Paid - Update My Score ✅</button>
-<p style="font-size:12px;color:#666;margin-top:8px">When you tap this, your Score + Limit will go UP like Fido!</p></div>
-</div>
-
-<!-- ACCOUNT -->
-<div id="account" class="page">
-<div class="card"><h3>👤 Create Account</h3>
-<label>Full Name</label><input id="accName" placeholder="Your full name">
-<label>Phone</label><input id="accPhone" placeholder="0598403067">
-<label>Ghana Card</label><input id="accCard" placeholder="GHA-...">
-<button class="btn" onclick="createAccount()">Create My Account</button><p id="accMsg" style="font-size:13px;margin-top:10px;color:green"></p></div>
-<div class="card"><h3>📞 Need Help?</h3><p>WhatsApp: 0598403067<br>Accra, Ghana<br>Mon - Sat: 8am - 8pm</p><a href="https://wa.me/233598403067?text=Hello%20George's%20Capital" style="display:block;text-align:center;background:#25D366;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px">Chat on WhatsApp</a></div>
-</div>
-
-<footer>© 2026 George's Capital • Build. Earn. Grow.</footer>
-<a class="wa" href="https://wa.me/233598403067">💬</a>
-
-<script>
-let score = parseInt(localStorage.getItem('gc_score')||'300');
-let limit = parseInt(localStorage.getItem('gc_limit')||'200');
-let loans = JSON.parse(localStorage.getItem('gc_loans')||'[]');
-function updateUI(){
-  document.getElementById('scoreDisplay').innerText = score;
-  document.getElementById('limitDisplay').innerText = 'GH₵ '+limit;
-  document.getElementById('availDisplay').innerText = 'GH₵ '+limit;
-  document.getElementById('limitBarFill').style.width = (limit/5000*100)+'%';
-  let lvl = score<400?'New Customer - Pay on time to grow!':score<600?'Good - Keep going!':score<750?'Great - You are trusted!':'Excellent - VIP Customer!';
-  document.getElementById('scoreLevel').innerText = lvl;
-  let list = document.getElementById('loanList');
-  if(loans.length===0) list.innerHTML='<p style="color:#666;font-size:14px">No loans yet. Apply for your first loan!</p>';
-  else list.innerHTML = loans.map((l,i)=>`<div class="loanRow"><span><b>GH₵ ${l.amt}</b><br><small>${l.date} • ${l.status}</small></span><span><b>Pay GH₵ ${l.total}</b><br><small>${l.daysLeft} days left</small></span></div>`).join('');
-}
-function showPage(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0);}
-function calc(){let a=document.getElementById('amount').value;document.getElementById('amtLabel').innerText=a;let t=a*1.069;document.getElementById('total').innerText='GH₵ '+t.toFixed(2);document.getElementById('interest').innerText=(t-a).toFixed(2);document.getElementById('loanAmt').value=a;document.getElementById('applyTotal').innerText='GH₵ '+t.toFixed(2);}
-function sendWhatsApp(){let n=document.getElementById('name').value,p=document.getElementById('phone').value,a=document.getElementById('loanAmt').value,card=document.getElementById('ghanaCard').value,pur=document.getElementById('purpose').value;if(!n||!p){alert('Enter name and phone');return;}let total=(a*1.069).toFixed(2);let msg=`Hello George's Capital, I want a loan.%0A%0AName: ${n}%0APhone: ${p}%0AGhana Card: ${card}%0AAmount: GH₵ ${a}%0APay back: GH₵ ${total} in 30 days%0APurpose: ${pur}`;window.open('https://wa.me/233598403067?text='+msg,'_blank');}
-function saveLoan(){let a=document.getElementById('loanAmt').value;let total=(a*1.069).toFixed(2);loans.push({amt:a,total:total,date:new Date().toLocaleDateString(),status:'Active',daysLeft:30});localStorage.setItem('gc_loans',JSON.stringify(loans));updateUI();alert('Loan saved! Now go to My Loans to see it.');showPage('myloans',document.querySelectorAll('.nav button')[2]);}
-function payBack(){if(loans.length===0){alert('No active loan to pay. Apply first!');return;}score+=80;if(score>850)score=850;if(limit===200)limit=500;else if(limit===500)limit=1000;else if(limit===1000)limit=2000;else if(limit===2000)limit=5000;loans[loans.length-1].status='Paid ✅';loans[loans.length-1].daysLeft=0;localStorage.setItem('gc_score',score);localStorage.setItem('gc_limit',limit);localStorage.setItem('gc_loans',JSON.stringify(loans));updateUI();alert('Well done! Score now '+score+' - Limit now GH₵ '+limit+'! Like Fido!');}
-function createAccount(){let n=document.getElementById('accName').value;if(!n){alert('Enter name');return;}document.getElementById('accMsg').innerText='Welcome '+n+'! Your account is created. Score: '+score+' | Limit: GH₵ '+limit;localStorage.setItem('gc_name',n);}
-document.getElementById('loanAmt').addEventListener('input',function(){document.getElementById('applyTotal').innerText='GH₵ '+(this.value*1.069).toFixed(2)});
-calc();updateUI();
-</script>
-</body>
-</html>
+<label>Purpose</label><select id="purpose"><option>Business</option><option>School Fees</
