@@ -245,5 +245,45 @@ footer span {
   <p>Educational demonstration website. Not a lending service.</p>
 </footer>
 
+<section id="auth-section" style="max-width:420px;margin:30px auto;padding:25px;background:#101827;color:white;border-radius:15px;font-family:Arial;">
+  <h2 style="text-align:center;color:#d4af37;">George's Capital</h2>
+  <h3 style="text-align:center;">Welcome Back</h3>
+
+  <div id="login-form">
+    <input id="login-email" type="email" placeholder="Email address" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
+    <input id="login-password" type="password" placeholder="Password" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
+    <button onclick="loginGC()" style="width:100%;padding:13px;background:#d4af37;border:0;">Login</button>
+    <p>New here? <a href="#" onclick="showSignup()" style="color:#d4af37;">Create an account</a></p>
+  </div>
+
+  <div id="signup-form" style="display:none;">
+    <input id="signup-name" placeholder="Full name" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
+    <input id="signup-email" type="email" placeholder="Email address" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
+    <input id="signup-password" type="password" placeholder="Create password" style="width:100%;padding:13px;margin:8px 0;box-sizing:border-box;">
+    <button onclick="signupGC()" style="width:100%;padding:13px;background:#d4af37;border:0;">Sign Up</button>
+    <p>Already registered? <a href="#" onclick="showLogin()" style="color:#d4af37;">Login</a></p>
+  </div>
+  <p id="auth-message"></p>
+</section>
+
+<script>
+function showSignup(){
+ document.getElementById('login-form').style.display='none';
+ document.getElementById('signup-form').style.display='block';
+}
+function showLogin(){
+ document.getElementById('signup-form').style.display='none';
+ document.getElementById('login-form').style.display='block';
+}
+function signupGC(){
+ document.getElementById('auth-message').textContent=
+ 'Account registration needs a secure authentication service to be connected.';
+}
+function loginGC(){
+ document.getElementById('auth-message').textContent=
+ 'Please connect the secure login service before signing in.';
+}
+</script>
+
 </body>
 </html>
