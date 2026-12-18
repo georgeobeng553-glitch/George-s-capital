@@ -96,7 +96,10 @@ function applyLoan(){
 let n=document.getElementById('name').value;
 let p=document.getElementById('phone').value;
 if(!n||!p){document.getElementById('applyMsg').textContent='⚠️ Fill your name and phone first.';return;}
-document.getElementById('applyMsg').textContent='✅ Thank you '+n+'! Your application don submit. We go contact you for WhatsApp.';
+document.getElementById('applyMsg').textContent='✅ Thank you '+n+'! Opening WhatsApp...';
+let a=document.getElementById('amount').value;
+let msg='Hello, I want to apply for a loan.%0AName: '+n+'%0APhone: '+p+'%0AAmount: GH₵ '+a;
+window.open('https://wa.me/233598403067?text='+msg);
 }
 </script>
 </body></html>
