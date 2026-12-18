@@ -58,3 +58,45 @@ footer{text-align:center;font-size:12px;color:#888;margin-top:10px}
 <label>Ghana Card Number</label><input id="ghanaCard" placeholder="GHA-123456789-0">
 <label>Loan Amount (GH₵)</label><input type="number" id="loanAmt" value="200">
 <label>Purpose</label><select id="purpose"><option>Business</option><option>School Fees</
+<option>Rent</option><option>Emergency</option><option>Other</option></select>
+<label>Repayment Period</label><select id="period"><option>30 days</option><option>14 days</option><option>7 days</option></select>
+<button class="btn" onclick="applyLoan()">Submit Application</button>
+<p id="applyMsg" style="font-size:14px"></p>
+</div></div>
+
+<div id="loans" class="page">
+<div class="card"><h3>📋 My Loans</h3>
+<p style="font-size:14px;line-height:1.6">No loan yet. Apply first, then your loan go show here.</p>
+<button class="btn" onclick="showPage('apply',document.querySelectorAll('.nav button')[1])">Apply Now →</button>
+</div></div>
+
+<div id="account" class="page">
+<div class="card" style="text-align:center">
+<img src="logo.png" style="width:90px;height:90px;object-fit:contain">
+<h3>My Account</h3>
+<p style="font-size:14px">Login to see your loan and score.</p>
+<a href="login.html"><button class="btn">Login</button></a>
+</div></div>
+
+<script>
+function showPage(id,btn){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+if(btn)btn.classList.add('active');
+window.scrollTo(0,0);
+}
+function calc(){
+let a=+document.getElementById('amount').value;
+document.getElementById('amtLabel').textContent=a;
+document.getElementById('interest').textContent=(a*0.069).toFixed(2);
+document.getElementById('total').textContent='GH₵ '+(a*1.069).toFixed(2);
+}
+function applyLoan(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+if(!n||!p){document.getElementById('applyMsg').textContent='⚠️ Fill your name and phone first.';return;}
+document.getElementById('applyMsg').textContent='✅ Thank you '+n+'! Your application don submit. We go contact you for WhatsApp.';
+}
+</script>
+</body></html>
